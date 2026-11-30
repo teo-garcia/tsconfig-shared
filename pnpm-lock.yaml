@@ -10,7 +10,7 @@ importers:
     devDependencies:
       '@teo-garcia/prettier-config-shared':
         specifier: ^0.2.9
-        version: 0.2.10(prettier@3.10.1)
+        version: 0.2.11(prettier@3.10.1)
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -23,8 +23,8 @@ importers:
 
 packages:
 
-  '@teo-garcia/prettier-config-shared@0.2.10':
-    resolution: {integrity: sha512-obCS5hxBBtQ/we0Czk9iiStU6ddtJLWTthDrwcTIRNFCSECLbvqrjabviaW+l7uVp972x3JQUyZAOopaapV2Lg==}
+  '@teo-garcia/prettier-config-shared@0.2.11':
+    resolution: {integrity: sha512-c+V/v3gmZtwTjmSqCn4xCqqHecyh5ZOucxXhBjySk5McyiAJyhLtkIATmzjMzBHUm269RZHP3/igceaf5kuZUg==}
     engines: {node: '>=24'}
     peerDependencies:
       prettier: ^3.0.0
@@ -63,7 +63,7 @@ packages:
 
 snapshots:
 
-  '@teo-garcia/prettier-config-shared@0.2.10(prettier@3.10.1)':
+  '@teo-garcia/prettier-config-shared@0.2.11(prettier@3.10.1)':
     dependencies:
       prettier: 3.10.1
 
